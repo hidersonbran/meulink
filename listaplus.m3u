@@ -1,0 +1,20 @@
+#EXTM3U
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
+#EXTINF:-1 xui-id="703" tvg-id="" tvg-name="GLOBO RJ FHD H264" tvg-logo="http://c1sdrv.site:80/images/6ea4e343de18aaed7b0057e4b69766a4.png" group-title="Canais | H264",GLOBO RJ FHD H264
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFt-TZR7RURpmflb0TkPg0jk/ts
+#EXTINF:-1 xui-id="469" tvg-id="Globosp.br" tvg-name="GLOBO RJ HD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RJ HD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFovcxncFs-7ffY3cbYO3RiM/ts
+#EXTINF:-1 xui-id="470" tvg-id="Globosp.br" tvg-name="GLOBO RPC CURITIBA FHD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RPC CURITIBA FHD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFqfPuTj5LgcFPXanbxPEc4w/ts
+#EXTINF:-1 xui-id="710" tvg-id="" tvg-name="GLOBO RPC CURITIBA FHD H264" tvg-logo="http://c1sdrv.site:80/images/6ea4e343de18aaed7b0057e4b69766a4.png" group-title="Canais | H264",GLOBO RPC CURITIBA FHD H264
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFh1FiPVgU672hR5bBe4dRKk/ts
+#EXTINF:-1 xui-id="471" tvg-id="Globosp.br" tvg-name="GLOBO RPC CURITIBA HD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RPC CURITIBA HD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFjFtmGh9rzp-krx0Sycc8jQ/ts
+#EXTINF:-1 xui-id="472" tvg-id="Globosp.br" tvg-name="GLOBO RPC MARINGA FHD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RPC MARINGA FHD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFkVUFtPlQrLo7GbvC5GnqNM/ts
+#EXTINF:-1 xui-id="473" tvg-id="Globosp.br" tvg-name="GLOBO RPC MARINGA HD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RPC MARINGA HD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFglSs5eGFY4EL9t4ybK3F8c/ts
+#EXTINF:-1 xui-id="474" tvg-id="Globosp.br" tvg-name="GLOBO RPC PARANAVAI FHD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RPC PARANAVAI FHD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFsovXRO7bjSMf4aE6a2kE1U/ts
+#EXTINF:-1 xui-id="475" tvg-id="Globosp.br" tvg-name="GLOBO RPC PARANAVAI HD" tvg-logo="http://c1sdrv.site:80/images/lO4I6ENDRiY1iG64O8qqg_HTxE89SClQUg0TVxJYSbEwgI0paHIWWh5aONsbH0hBZtmtqsEgmgmDLrGNWnD0k7lxik7ki3GwUj94l6EowoeCJcWz6Hsbwa6y8p1lKq7pYcqp5N5IBfUF5BaD2AiS9gBWugUuWn1zK3n6Tqjdhu8.png" group-title="Canais | Globos",GLOBO RPC PARANAVAI HD
+http://c1sdrv.site:80/play/ut2qUW7RHnh31LK7kWcZFtpJEIaQ-WZPM5i3-ctFhzc/ts
